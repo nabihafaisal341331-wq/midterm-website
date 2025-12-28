@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junto Club | Professional Platform</title>
+    
+    <style>
+        :root {
+            --navy: #14213d; /* Dark Blue from your logo */
+            --gold: #fca311; /* Gold from your logo */
+            --light-grey: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body { background-color: var(--white); color: var(--navy); }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: var(--white);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-area { display: flex; align-items: center; }
+        .logo-area img { height: 55px; margin-right: 12px; }
+        .brand-name { font-weight: 800; font-size: 1.6rem; color: var(--navy); }
+
+        .nav-links { display: flex; list-style: none; }
+        .nav-links li a { 
+            text-decoration: none; 
+            color: var(--navy); 
+            font-weight: 600; 
+            margin-left: 35px; 
+            font-size: 1rem;
+        }
+        .nav-links a:hover { color: var(--gold); }
+        .contact-btn { 
+            background: var(--navy); 
+            color: white !important; 
+            padding: 12px 25px; 
+            border-radius: 8px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff 50%, #fff8e1 100%);
+        }
+
+        .hero h1 { font-size: 3.8rem; line-height: 1.2; margin-bottom: 25px; }
+        .highlight { color: var(--gold); }
+        .hero p { font-size: 1.3rem; color: #444; max-width: 800px; margin: 0 auto 40px; }
+
+        .btn-main {
+            background: var(--navy);
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn-main:hover { background: var(--gold); color: var(--navy); }
+
+        /* Cards Section */
+        .features { padding: 100px 8%; background: var(--light-grey); }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 2.8rem; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border-top: 6px solid var(--navy);
+            transition: 0.4s;
+        }
+        .card:hover { transform: translateY(-15px); border-top-color: var(--gold); }
+        .card h3 { margin-bottom: 25px; font-size: 1.8rem; }
+        .card ul { list-style: none; }
+        .card li { margin-bottom: 15px; font-size: 1.1rem; color: #555; position: relative; padding-left: 30px; }
+        .card li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+
+        /* Comparison Section */
+        .compare-section { padding: 100px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .compare-text h2 { font-size: 3rem; margin-bottom: 20px; }
+        
+        .box-red { border: 2px solid #ffdede; padding: 40px; border-radius: 15px; margin-bottom: 25px; }
+        .box-navy { background: var(--navy); color: white; padding: 40px; border-radius: 15px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="logo .jpeg" height="100" width="100"/>
+        <span class="brand-name">JUNTO CLUB</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Work</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Member management made <br><span class="highlight">easy and automated.</span></h1>
+        <p>Grow your organization with a simple, intuitive and powerful membership system. Junto automates renewals, email reminders, and payments so you can focus on your members.</p>
+        <button class="btn-main">Start Your Trial</button>
+    </header>
+
+    <section class="features">
+        <div class="section-header">
+            <h2>Everything you need to run your membership program</h2>
+            <p>Our mission is to help organizations build communities worldwide through software that’s both simple and powerful.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Management</h3>
+                <ul>
+                    <li>Membership Types</li>
+                    <li>Multiple Admin Access</li>
+                    <li>Custom CRM Fields</li>
+                    <li>Members CRM</li>
+                    <li>Members Timeline</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Billing</h3>
+                <ul>
+                    <li>Financial Configuration</li>
+                    <li>One Page Purchase</li>
+                    <li>Process payments</li>
+                    <li>Automated Renewals Reminders</li>
+                    <li>Financial Reports</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Engagement</h3>
+                <ul>
+                    <li>Member Portal</li>
+                    <li>Membership Website Builder</li>
+                    <li>Email Campaigns</li>
+                    <li>Embeddable widgets</li>
+                    <li>Digital Membership Cards</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Analytics</h3>
+                <ul>
+                    <li>Member growth & churn rates</li>
+                    <li>Payment stats & revenue</li>
+                    <li>Engagement metrics</li>
+                    <li>Google Analytics</li>
+                    <li>Stripe / payment dashboards</li>
+                </ul>
+                </div>
+        </div>
+    </section>
+
+    <section class="compare-section">
+        <div class="compare-text">
+            <h2>From member chaos to seamless management.</h2>
+        </div>
+        <div class="compare-visuals">
+            <div class="box-navy">
+                <p>❌ Messy spreadsheets and manual work.</p>
+                <p>❌Clunky, confusing platforms that slow you down.</p>
+                <p>❌No clear insights or reporting.</p>
+                <p>❌Outdated data that doesn’t sync.</p>
+                <p>❌Lost time on admin and payment reminders.</p>
+            </div>
+            <br>
+            <div class="box-navy">
+                <p>✅ Automated, simple, and organized.</p>
+                <p>✅ Simple, intuitive software anyone can use.</p>
+                <p>✅ Real-time insights and reports.</p>
+                <p>✅ Always up to date and synced.</p>
+                <p>✅ Automated renewals and reminders.</p>
+            </div>
+            </div>
+            </section>
+            <section class="features">
+                <div class="compare-text">
+                <h2>Digital Membership Card Software</h2>
+                <p>Digital membership cards are a great way to give members additional benefits and foster a sense of community.</p>
+                <br>
+                <h4><ul>
+                    <li>No credit card required</li>
+                    <li>No setup costs</li>
+                    <li>No hidden fees</li>
+                </h4></ul>
+                
+            </div>
+        </div>
+    </section>
+    <br>
+     <section class="white">
+        <div class="highlight">
+           <center><h1><bold>How we support you from day one</h1></center></bold>
+            </div>
+            <br>
+        
+           <br>
+         <center>
+        <div class="card">
+            <div class="box-navy">
+                <h3>Migrate your members</h3>
+                <p>We'll help clean and import your data,
+                    no matter what format it's in it.</p>
+            </div>
+            </div>
+            <br>
+            <br>
+            <div class="card">
+            <div class="box-navy">
+                     <h3>Set up your data and templates</h3>                                                                                               
+                    <p>Get help configuring custom fields,email templates
+                        and integrations.</p>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="card">
+            <div class="box-navy">
+                <h3>Responsive chat support</h3>
+                <p>Have a question or issue? Real humans are ready to help.</p>
+                </div>
+                </div>
+                </center>
+            </section>
+            <br>
+            <img src="image.png" alt="Image"
+  style="float:left; width:150px; margin-right:20px;">
+  <br>
+
+            <section class="features">
+                <div class="compare-text">
+                    <h2>Keep your members</h2> 
+                    <h2>connected with digital cards</h2>
+                    <br>
+                    <p>Junto  integrates with Apple Wallet and Google Wallet,</p>
+                        <p>giving your members instant access from their phones</p> 
+                        <p>or smartwatches.</p>
+                        <br>
+                        <p>Members already keep tickets, passes,</p> 
+                        <p>and loyalty cards in their wallets—</p>
+                        <p>now they can keep their memberships too.</p>
+                </div>
+                </aside>
+                <br>
+            </section>
+            <br>
+            <br>
+        
+            <section>
+                <center>
+                    <div class="box-navy">
+                   <h1>Ready to get your time back with Junto?</h1>
+                   <br>
+                    <p>Start your free trial today. It’s quick, easy, and commitment-free.</p>
+            </center> 
+            </div>
+                </div>
+            </section>
+</body>
+</html>
