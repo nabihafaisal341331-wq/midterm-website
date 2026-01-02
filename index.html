@@ -55,11 +55,52 @@
             border-radius: 8px;
         }
 
-        /* Hero Section */
-        .hero {
-            padding: 120px 8%;
-            text-align: center;
-            background: linear-gradient(135deg, #ffffff 50%, #fff8e1 100%);
+  /* Hero Section */
+.hero {
+    position: relative; /* needed if we add overlay later */
+    padding: 120px 8%;
+    text-align: center;
+
+    /* Background image with subtle gradient for readability */
+    background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)),
+                url("images/background image.png") no-repeat center center;
+    background-size: cover;
+
+    /* Text styling */
+    color: #222;          /* dark text for clarity */
+    font-weight: 600;     /* makes headings slightly bolder */
+    line-height: 1.5;     /* improves readability */
+}
+
+/* Optional: Make headings stand out more */
+.hero h1, .hero h2, .hero h3 {
+    color: #111;          /* very dark for headings */
+    margin-bottom: 20px;
+}
+
+/* Optional: Paragraph text slightly softer */
+.hero p {
+    color: #333;          /* softer dark for paragraph */
+    margin-bottom: 30px;
+}
+
+/* Optional: Hero button styling */
+.hero button {
+    background-color: #0b1b3f; /* dark navy button */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background-color: #1a2a5a;
+}
+
+
         }
 
         .hero h1 { font-size: 3.8rem; line-height: 1.2; margin-bottom: 25px; }
@@ -105,11 +146,38 @@
         .card li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
 
         /* Comparison Section */
-        .compare-section { padding: 100px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-        .compare-text h2 { font-size: 3rem; margin-bottom: 20px; }
-        
-        .box-red { border: 2px solid #ffdede; padding: 40px; border-radius: 15px; margin-bottom: 25px; }
-        .box-navy { background: var(--navy); color: white; padding: 40px; border-radius: 15px; }
+        .compare-section { 
+    padding: 100px 8%; 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 60px; 
+    align-items: center; 
+
+    background-image: url("images/bg image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.box-navy {
+    background: var(--navy);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.box-navy {
+    position: relative;
+    z-index: 2;
+}
+.box-red { border: 2px solid #ffdede; padding: 40px; border-radius: 15px; margin-bottom: 25px; } .box-navy { background: var(--navy); 
+    color: white; padding: 40px; border-radius: 15px; } .card-heading {
+.compare-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
     </style>
 </head>
 <body>
@@ -141,7 +209,11 @@
         </div>
         <div class="grid">
             <div class="card">
-                <h3>Management</h3>
+   <h3class="card-heading">
+        <img src="images/management.jpeg" class="card-icon" alt="Management" height="100" width="100">
+        </h3class>
+                <h3>Management 
+    </h3>
                 <ul>
                     <li>Membership Types</li>
                     <li>Multiple Admin Access</li>
@@ -149,8 +221,14 @@
                     <li>Members CRM</li>
                     <li>Members Timeline</li>
                 </ul>
+</h3>
+
+
             </div>
             <div class="card">
+                <h3class="card-heading">
+        <img src="images/billing.jpeg" class="card-icon" alt="Management" height="100" width="100">
+        </h3class>
                 <h3>Billing</h3>
                 <ul>
                     <li>Financial Configuration</li>
@@ -161,6 +239,9 @@
                 </ul>
             </div>
             <div class="card">
+                  <h3class="card-heading">
+        <img src="images/engagement.jpeg" class="card-icon" alt="Management" height="100" width="100">
+        </h3class>
                 <h3>Engagement</h3>
                 <ul>
                     <li>Member Portal</li>
@@ -171,6 +252,9 @@
                 </ul>
             </div>
             <div class="card">
+  <h3class="card-heading">
+        <img src="images/analytics.jpeg" class="card-icon" alt="Management" height="100" width="100">
+        </h3class>
                 <h3>Analytics</h3>
                 <ul>
                     <li>Member growth & churn rates</li>
@@ -182,13 +266,15 @@
                 </div>
         </div>
     </section>
+<section class="compare-section">
+    <div class="compare-text"></div>
 
-    <section class="compare-section">
-        <div class="compare-text">
-            <h2>From member chaos to seamless management.</h2>
-        </div>
-        <div class="compare-visuals">
+    <div class="compare-visuals">
+        <h1><strong> Member Chaos To Seamless Management</h1></strong>
+    </div>
+    
             <div class="box-navy">
+                <h3>BEFORE</h3>
                 <p>❌ Messy spreadsheets and manual work.</p>
                 <p>❌Clunky, confusing platforms that slow you down.</p>
                 <p>❌No clear insights or reporting.</p>
@@ -197,6 +283,7 @@
             </div>
             <br>
             <div class="box-navy">
+                <h3>AFTER</h3>
                 <p>✅ Automated, simple, and organized.</p>
                 <p>✅ Simple, intuitive software anyone can use.</p>
                 <p>✅ Real-time insights and reports.</p>
@@ -205,6 +292,14 @@
             </div>
             </div>
             </section>
+
+  </div>
+</section>
+
+
+  </div>
+</section>
+
             <section class="features">
                 <div class="compare-text">
                 <h2>Digital Membership Card Software</h2>
